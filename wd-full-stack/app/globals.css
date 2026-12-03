@@ -1,0 +1,132 @@
+/*
+ * Author: Zara Qadri
+ * Date: December 3, 2026
+ * This stylesheet controls the appearance of the website.
+ * It uses a muted light blue and dark navy colour scheme.
+ * Styles are applied to the navigation and movie cards.
+ * The layout adjusts to different screen sizes.
+ * The output is a clean and consistent movie website.
+ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c8d9e8;
+    color: #172554;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation bar */
+
+.navbar {
+    background-color: #b1c7dc;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar h1 {
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #172554;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Main content */
+
+.main-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 25px;
+    flex: 1;
+}
+
+.main-content > h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.main-content > p {
+    margin-bottom: 35px;
+}
+
+/* Movie cards */
+
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(250px, 100%), 1fr)
+    );
+    gap: 20px;
+}
+
+.movie-card {
+    background-color: #dce7f1;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #9eb6cd;
+}
+
+.movie-card h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.movie-card p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.movie-card:hover {
+    background-color: #e5edf5;
+}
+
+/* Temporarily hide footer */
+
+.footer {
+    display: none;
+}
+
+/* Mobile styling */
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .main-content {
+        padding: 25px 15px;
+    }
+
+    .main-content > h1 {
+        font-size: 28px;
+    }
+
+    .movie-list {
+        grid-template-columns: 1fr;
+    }
+}
