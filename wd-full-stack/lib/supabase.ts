@@ -1,3 +1,4 @@
+
 /*
  * Author: Zara Qadri
  * Date: December 3, 2026
@@ -17,6 +18,3 @@ export const supabase = createClient(
     supabaseUrl,
     supabaseKey
 );
-
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!;
