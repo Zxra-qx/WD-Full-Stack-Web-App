@@ -53,7 +53,11 @@ export default function Navbar() {
                 <Link href="/#movies">Movies</Link>
 
                 {loggedIn ? (
-                    <button type="button" onClick={handleLogout}>
+                    <button
+                        type="button"
+                        onClick={handleLogout}
+                        className="text-[#172554] font-bold text-base bg-transparent border-none cursor-pointer hover:underline"
+                    >
                         Logout
                     </button>
                 ) : (
