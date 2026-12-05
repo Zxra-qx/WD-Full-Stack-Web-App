@@ -200,7 +200,7 @@ export default function MovieList() {
         <section>
             {/* Only admins see Add Movie */}
             {isAdmin && (
-                <div>
+                <div className="movie-management">
                     <button type="button" onClick={handleAdd}>
                         Add Movie
                     </button>

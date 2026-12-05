@@ -56,7 +56,7 @@ export default function Navbar() {
                     <button
                         type="button"
                         onClick={handleLogout}
-                        className="text-[#172554] font-bold text-base bg-transparent border-none cursor-pointer hover:underline"
+                        className="logout-button"
                     >
                         Logout
                     </button>
